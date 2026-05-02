@@ -1,0 +1,11 @@
+{
+  "name": "backup-time-lite",
+  "version": "1.0.0",
+  "description": "Lightweight alternative to Time Machine for dev folders.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "P1Piyush",
+  "license": "MIT"
+}
